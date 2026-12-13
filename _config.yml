@@ -1,0 +1,12 @@
+# GitHub Pages configuration
+# This file tells GitHub Pages to serve the site as-is (no Jekyll processing).
+# The site is plain HTML/CSS/JS and does not need a Jekyll theme.
+
+# Disable Jekyll processing — required so files starting with _ are served correctly
+# and so data/talks.js is not ignored.
+exclude: []
+include: ["_config.yml"]
+
+# Optional: set your custom domain here if you have one
+# e.g. domain: chinmayi.dev
+# Then create a CNAME file in this directory containing just: chinmayi.dev

@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chinmayi D S — Software developer, open-source contributor, and community speaker. GSoC 2025 Drupal · LFX 2024 Hyperledger · GDG · FOSS · Girls Leading Tech." />
+    <meta
+      property="og:title"
+      content="Chinmayi D S — Developer Advocate & Community Speaker" />
+    <meta
+      property="og:description"
+      content="Speaker portfolio: DevFest GDG, Cloud Community Days, Drupal, FOSS United, GSoC 2025, LFX 2024, and more." />
+    <meta property="og:type" content="website" />
+    <title>Chinmayi D S — Developer Advocate &amp; Speaker</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <header class="site-header" id="site-header">
+      <nav class="nav container">
+        <a href="#hero" class="nav-logo"
+          >CDS<span class="nav-logo-dot">.</span></a
+        >
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#speaking">Speaking</a></li>
+          <li><a href="#featured-talks">Talks</a></li>
+          <li><a href="#open-source">Open Source</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <!-- Stage banner background -->
+        <div class="hero-banner" id="hero-banner">
+          <!-- Banner image injected by JS from SITE_CONFIG.heroBanner in data/talks.js -->
+          <div class="hero-banner-overlay"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="hero-eyebrow reveal">
+              Software Developer · Open Source Contributor · Tech Speaker · 10+
+              Talks
+            </p>
+            <h1 class="hero-name reveal">Chinmayi<br /><em>D S</em></h1>
+            <p class="hero-intro reveal">
+              I build software, contribute to open source, and speak at
+              developer communities across India. GSoC 2025 contributor at
+              Drupal. LFX Mentee 2024 at Hyperledger Fabric. Currently a
+              Management Trainee in Digital Engineering at IndusInd Bank.
+            </p>
+            <div class="hero-links reveal">
+              <a
+                href="https://www.linkedin.com/in/chinmayi-d-s-2608b0263"
+                target="_blank"
+                rel="noopener"
+                class="hero-link"
+                aria-label="LinkedIn">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/urgetolearn"
+                target="_blank"
+                rel="noopener"
+                class="hero-link"
+                aria-label="GitHub">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+              <a
+                href="mailto:chinmayishaan2316@gmail.com"
+                class="hero-link"
+                aria-label="Email">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                Email
+              </a>
+            </div>
+            <div class="hero-ctas reveal">
+              <a href="#speaking" class="btn-primary"
+                >View speaking engagements ↓</a
+              >
+              <div class="portrait-badge">
+                <span class="badge-line">NITK Surathkal</span>
+                <span class="badge-line">B.Tech · Mech · 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portrait -->
+          <div class="hero-portrait reveal">
+            <div class="portrait-frame">
+              <img src="assets/portrait.jpeg" alt="Chinmayi D S" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-scroll-hint">
+          <span>scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="section-label reveal">About</div>
+          <div class="about-grid">
+            <div class="about-heading reveal">
+              <h2>From pistons<br />to <em>pull requests</em></h2>
+            </div>
+            <div class="about-body">
+              <p class="about-lead reveal">
+                I'm a software developer and community speaker based in Mumbai,
+                currently a Management Trainee in Digital Engineering at
+                IndusInd Bank. My undergraduate degree at NITK Surathkal is in
+                Mechanical Engineering but software got me first.
+              </p>
+              <p class="reveal">
+                I've contributed to open source through Google Summer of Code
+                2025 with the Drupal Association, where I built a UI-driven
+                field display management module, and through LFX Mentorship 2024
+                with Hyperledger Fabric, where I built a VS Code debugger
+                extension for chaincode development. I also interned at Apollo
+                Global Management as a Tech Intern.
+              </p>
+              <p class="reveal">
+                I speak at GDG, FOSS United, Girls Leading Tech, and other
+                community events on topics ranging from open-source contribution
+                to developer tooling to AI. I believe the most useful thing a
+                developer can do is make hard things understandable on stage and
+                in code.
+              </p>
+              <div class="about-tags reveal">
+                <span class="tag">Open Source</span>
+                <span class="tag">Developer Tooling</span>
+                <span class="tag">Cloud &amp; Infrastructure</span>
+                <span class="tag">Community Building</span>
+                <span class="tag">Blockchain</span>
+                <span class="tag">Fintech &amp; AI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <div class="stat-icon">🎙️</div>
+              <div class="stat-label">Speaker</div>
+              <div class="stat-note">
+                GDG Cloud Bengaluru · Cloud Community Days Pune · FOSS United ·
+                Girls Leading Tech · DevCon &amp; more
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🌐</div>
+              <div class="stat-label">Open Source</div>
+              <div class="stat-note">
+                Google Summer of Code 2025 · LFX Mentorship 2024 · Drupal ·
+                Hyperledger Fabric
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🎓</div>
+              <div class="stat-label">Mentoring</div>
+              <div class="stat-note">
+                GHCI 2025 · How to Crack LFX Workshop · Hacktoberfest ·
+                Hackathon Judging
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🏛️</div>
+              <div class="stat-label">Currently</div>
+              <div class="stat-note">
+                Management Trainee – Digital Engineering at IndusInd Bank ·
+                Based in Mumbai
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPEAKING -->
+      <section class="speaking section" id="speaking">
+        <div class="container">
+          <div class="section-label reveal">Speaking</div>
+          <h2 class="section-heading reveal">
+            On stage &amp; in the community
+          </h2>
+          <p class="section-subheading reveal">
+            I speak at developer conferences, community meetups, and technology
+            events on topics spanning cloud, open source, developer tooling, and
+            AI.
+          </p>
+
+          <!-- Dynamically rendered from TALKS data — see js/main.js -->
+          <div class="speaking-grid" id="speaking-grid">
+            <noscript
+              ><p>
+                Please enable JavaScript to view speaking engagements.
+              </p></noscript
+            >
+          </div>
+
+          <div class="speaking-cta reveal">
+            <p>Interested in having me speak at your event?</p>
+            <a href="#contact" class="btn-primary"
+              >Send a speaking invitation</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED TALKS (video embeds) -->
+      <section class="featured-talks section" id="featured-talks">
+        <div class="container">
+          <div class="section-label reveal">Featured Talks</div>
+          <h2 class="section-heading reveal">Watch the talks</h2>
+          <p class="section-subheading reveal">
+            Recorded sessions, conference talks, and community conversations.
+          </p>
+          <div class="videos-grid" id="videos-grid"></div>
+        </div>
+      </section>
+
+      <!-- OPEN SOURCE -->
+      <section class="open-source section" id="open-source">
+        <div class="container">
+          <div class="section-label reveal">Open Source</div>
+          <h2 class="section-heading reveal">Contributing to the commons</h2>
+          <p class="section-subheading reveal">
+            I've contributed to open-source through structured mentorship
+            programs, working with global maintainers on real production
+            codebases.
+          </p>
+          <div class="oss-cards" id="oss-cards"></div>
+          <div class="oss-extra reveal">
+            <p>
+              Open source is how I learned to read large, unfamiliar codebases,
+              write maintainable code, and collaborate asynchronously with
+              global communities — skills that shape how I work every day.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-label reveal">Projects</div>
+          <h2 class="section-heading reveal">Selected work</h2>
+          <p class="section-subheading reveal">
+            Projects built through open-source programs, community talks, and
+            independent work.
+          </p>
+          <div class="projects-grid" id="projects-grid">
+            <!-- Populated from PROJECTS array in data/talks.js -->
+          </div>
+          <div class="projects-github reveal">
+            <p>See all my work on GitHub →</p>
+            <a
+              href="https://github.com/urgetolearn"
+              target="_blank"
+              rel="noopener"
+              class="btn-secondary">
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="section-label reveal">Contact</div>
+          <div class="contact-inner">
+            <div class="contact-text">
+              <h2 class="reveal">
+                Let's build something<br /><em>together</em>
+              </h2>
+              <p class="reveal">
+                I'm open to speaking invitations, panel participation, podcast
+                appearances, workshop facilitation, open-source collaboration,
+                and technical writing opportunities.
+              </p>
+              <p class="reveal">
+                If you're organising a developer event and think I'd be a good
+                fit, I'd love to hear from you.
+              </p>
+            </div>
+            <div class="contact-cards reveal">
+              <a href="mailto:chinmayishaan2316@gmail.com" class="contact-card">
+                <div class="contact-card-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-card-label">Email</div>
+                  <div class="contact-card-value">
+                    chinmayishaan2316@gmail.com
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/chinmayi-d-s-2608b0263"
+                target="_blank"
+                rel="noopener"
+                class="contact-card">
+                <div class="contact-card-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-card-label">LinkedIn</div>
+                  <div class="contact-card-value">
+                    linkedin.com/in/chinmayi-d-s-2608b0263
+                  </div>
+                </div>
+              </a>
+              <a
+                href="https://github.com/urgetolearn"
+                target="_blank"
+                rel="noopener"
+                class="contact-card">
+                <div class="contact-card-icon">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.87 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-card-label">GitHub</div>
+                  <div class="contact-card-value">github.com/urgetolearn</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="footer-name">Chinmayi D S</span>
+        <span class="footer-role"
+          >Software Developer · Open Source Contributor · Community
+          Speaker</span
+        >
+        <span class="footer-note"
+          >Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</span
+        >
+      </div>
+    </footer>
+
+    <script src="data/talks.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
