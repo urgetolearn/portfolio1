@@ -436,8 +436,6 @@
 
     $$('.project-card', grid).forEach(card => revealObserver.observe(card));
   }
-
-  // ── Init ──────────────────────────────────────────────────────
   function init() {
     renderHeroBanner();
     renderSpeakerReel();
